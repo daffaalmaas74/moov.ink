@@ -1,0 +1,246 @@
+* {
+ 
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #F7D1F8, #FCD9D2, #FEEFCB);
+  background-size: cover;
+
+}
+
+/*----------Navigation-------*/
+#nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  height: auto;
+}
+
+.navbar-brand img {
+  width: 50px;
+  padding-left: 30px;
+}
+
+.navbar-nav li {
+  padding: 0 10px;
+}
+
+.navbar-nav li a {
+  float: right;
+  text-align: left;
+}
+
+#nav-bar ul li a:hover {
+  color: #E88F4A!important;
+}
+
+.navbar {
+  background: #621E80;
+}
+
+.navbar-toggler {
+  border: none!important;
+}
+
+.nav-link {
+  color: #fff!important;
+  font-weight: 500;
+  font-size: 18px;
+  font-family: fantasy;
+}
+
+
+
+/*--------Footer-------*/
+#footer {
+  background: #333;
+  color: #fff;
+  padding: 12px;
+}
+
+.fa-heart-o {
+  margin: 3px;
+  color: red;
+}
+
+.text {
+  color: #000000;
+  text-align: center;
+  text-shadow: 0px 5px 5px rgba(70,70,60,0.3);
+  font-family: fantasy;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 80px;
+}
+
+/*----  Image  ----*/
+#cards_landscape_wrap-2 {
+  text-align: center;
+  background: none;
+}
+
+#cards_landscape_wrap-2 .container {
+  padding-top: 0px; 
+  padding-bottom: 0px;
+}
+
+#cards_landscape_wrap-2 a {
+  text-decoration: none;
+  outline: none;
+}
+
+#cards_landscape_wrap-2 .card-flyer {
+  border-radius: 5px;
+}
+
+#cards_landscape_wrap-2 .card-flyer .image-box {
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.50);
+  border-radius: 5px;
+}
+
+#cards_landscape_wrap-2 .card-flyer .image-box img {
+  transition: all .9s ease; 
+  width: 100%;
+  height: 200px;
+}
+
+#cards_landscape_wrap-2 .card-flyer:hover .image-box img {
+  opacity: 0.7;
+  transform: scale(1.15);
+}
+
+#cards_landscape_wrap-2 .card-flyer .text-box {
+  text-align: center;
+}
+
+#cards_landscape_wrap-2 .card-flyer .text-box .text-container {
+  padding: 30px 18px;
+}
+
+#cards_landscape_wrap-2 .card-flyer {
+  background: #FFFFFF;
+  margin-top: 50px;
+  transition: all 0.2s ease-in;
+  box-shadow: 0px 3px 4px rgba(0, 0, 0, 0.40);
+}
+
+#cards_landscape_wrap-2 .card-flyer:hover {
+  background: #fff;
+  box-shadow: 0px 15px 26px rgba(0, 0, 0, 0.50);
+  transition: all 0.2s ease-in;
+  margin-top: 50px;
+}
+
+#cards_landscape_wrap-2 .card-flyer .text-box p {
+  margin-top: 10px;
+  margin-bottom: 0px;
+  padding-bottom: 0px; 
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #000000;
+  text-align: center;
+}
+
+#cards_landscape_wrap-2 .card-flyer .text-box h6 {
+  margin-top: 0px;
+  margin-bottom: 4px; 
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: 'Roboto Black', 'sans-serif';
+  letter-spacing: 1px;
+  color: #000000;
+}
+
+
+
+footer {
+  background-color: #621E80;
+}
+
+.footerContainer {
+  width: 100%;
+  padding: 50px 20px 0;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+}
+
+.socialIcons a {
+  text-decoration: none;
+  padding: 10px;
+  background-color: white;
+  margin: 10px;
+  border-radius: 50%;
+}
+
+.socialIcons a i {
+  font-size: 2em;
+  color: black;
+  opacity: 0.9;
+}
+
+.socialIcons a:hover {
+  background-color: #111;
+  transition: 0.5s;
+}
+
+.socialIcons a:hover i {
+  color: white;
+  transition: 0.5s;
+}
+
+.footerNav {
+  margin: 0;
+  margin-bottom: 0;
+}
+
+.footerNav ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+}
+
+.footerNav ul li a {
+  color: white;
+  margin: 20px;
+  text-decoration: none;
+  font-size: 1.3em;
+  opacity: 0.7;
+  transition: 0.5s;
+}
+
+.footerNav ul li a:hover {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+footer p {
+  text-align: center;
+  color: white;
+  opacity: 0.7;
+  font-size: 1.2em;
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+
+}
+@media (max-width: 575px) {
+  #cards_landscape_wrap-2 .card-flyer {
+    width: calc(30% - 10px);
+    height:   300px;
+
+        }
+
+        #cards_landscape_wrap-2 .container {
+  padding-top: 0px; 
+  padding-bottom: 0px;
+  width:  20%;
+}
+}
